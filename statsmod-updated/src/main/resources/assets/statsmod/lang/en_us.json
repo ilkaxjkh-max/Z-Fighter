@@ -1,0 +1,10 @@
+{
+  "key.statsmod.open_stats": "Open RPG Stats",
+  "key.statsmod.open_skills": "Open Skills",
+  "key.statsmod.use_skill_1": "Use Skill (Slot 1)",
+  "key.statsmod.use_skill_2": "Use Skill (Slot 2)",
+  "key.statsmod.use_skill_3": "Use Skill (Slot 3)",
+  "key.statsmod.use_skill_4": "Use Skill (Slot 4)",
+  "key.statsmod.use_skill_5": "Use Skill (Slot 5)",
+  "category.statsmod.rpg": "RPG Stats & Skills"
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "statsmod",
+  "version": "1.0.0",
+  "name": "RPG Stats & Skills",
+  "description": "Neon RPG-adventure stats and skills system with traits, perks, races and rarities.",
+  "authors": ["You"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.statsmod.StatsMod"],
+    "client": ["com.statsmod.client.StatsModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
